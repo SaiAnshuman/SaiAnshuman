@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @SaiAnshuman
+- 👋 Hi, I’m LUMI
 - 👀 I’m interested in Space Research
 - 🌱 I’m currently learning Science,Maths,Guitar, & a bit of Advanced Coding
 - 💞️ I’m looking to collaborate on space game making
